@@ -25,6 +25,23 @@ with their work, their topics, and when they lived.
 
 **280,708 people · 564,486 works · 2,050,629 topic edges · 253,815 platform identities**
 
+<!-- siso-bigger:start siso-people-graph. Written by bigger.py from bigger.json in SISO's platform repo. Edit it there, not here. -->
+## The bigger picture
+
+<a href="https://www.sisolabs.space/ecosystem/zoom/#siso-people-graph"><picture><source media="(max-width: 600px)" srcset="https://www.sisolabs.space/ecosystem/zoom/siso-people-graph-phone.svg"><img src="https://www.sisolabs.space/ecosystem/zoom/siso-people-graph.svg" width="820" alt="A slow zoom out from People Graph, to the part of SISO it belongs to, to all seven parts, to every kind of business."></picture></a>
+
+Agents are going to run a lot of the world's businesses. They'll need software that's right, tools they can trust, and somewhere to look things up. We build those parts, in the open where we can, and each one makes the others better. The aim: any business says how it works, and gets a system of its own.
+
+| | People Graph |
+|---|---|
+| **Where it fits** | One of the seven parts we build with. People Graph finds who knows best. |
+| **Today** | 280,708 people and 564,486 things they made, across books, code and video, joined up by person. |
+| **At 100 times the size** | Every maker in every field, each with their own words and the second they said them. |
+| **The impossible job** | Everyone who ever made something, in one place, so any question reaches the person who knows best. |
+
+The last two rows are where we're heading, not what it does yet. [See how all the parts fit together](https://www.sisolabs.space/ecosystem/).
+<!-- siso-bigger:end -->
+
 ## Why this exists
 
 Domains scrape *content*. But content is made by *people*, and the same human
