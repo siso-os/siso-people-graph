@@ -152,10 +152,10 @@ know which database holds the answer.
 
 ## Part of
 
-The [SISO Foundry](https://github.com/sisodias/siso-foundry) — one
+The SISO Foundry — one
 domain-agnostic engine: scrape the content, scrape the people who make it, watch
 them over time, then research over the result. Books come from the
-[SISO Book Library](https://github.com/sisodias/siso-book-library).
+[SISO Book Library](https://github.com/siso-os/siso-book-library).
 
 <!-- siso-os:ask -->
 ---
